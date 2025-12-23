@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sanju Fashion | Ladies Boutique Kanchipuram</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <style>
+    body{
+      margin:0;
+      font-family: Arial, sans-serif;
+      background:#f5f5f5;
+      color:#333;
+    }
+    header{
+      background:#8e24aa;
+      color:#fff;
+      text-align:center;
+      padding:30px 15px;
+    }
+    header img{
+      width:140px;
+      background:#fff;
+      padding:10px;
+      border-radius:10px;
+      margin-bottom:10px;
+    }
+    section{
+      background:#fff;
+      margin:15px;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+    h2{
+      color:#8e24aa;
+      margin-top:0;
+    }
+    ul{
+      padding-left:20px;
+    }
+    footer{
+      background:#8e24aa;
+      color:#fff;
+      text-align:center;
+      padding:12px;
+      font-size:14px;
+    }
+    .btn{
+      display:inline-block;
+      background:#8e24aa;
+      color:#fff;
+      padding:10px 15px;
+      border-radius:6px;
+      text-decoration:none;
+      margin-top:10px;
+    }
+    .center{
+      text-align:center;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <!-- LOGO FILE NAME: logo.png -->
+  <img src="logo.png" alt="Sanju Fashion Logo">
+  <h1>Sanju Fashion</h1>
+  <p>Ladies Boutique – Kanchipuram</p>
+</header>
+
+<section>
+  <h2>About Us</h2>
+  <p>
+    Sanju Fashion is a ladies boutique in Kanchipuram offering
+    designer blouse stitching, bridal wear, alterations and
+    home service tailoring with quality and elegance.
+  </p>
+</section>
+
+<section>
+  <h2>Our Services</h2>
+  <ul>
+    <li>Ladies Boutique</li>
+    <li>Designer Blouse Stitching</li>
+    <li>Bridal Wear</li>
+    <li>Alterations</li>
+    <li>Home Service Available</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Contact Details</h2>
+  <p><b>Owner:</b> Karpagam</p>
+  <p><b>Phone:</b> +91 8939618350</p>
+  <p>
+    <b>Address:</b><br>
+    No.60, Ponnurangam Avenue,<br>
+    Thiruveethi Pallam, Tollgate,<br>
+    Kanchipuram – 603001
+  </p>
+
+  <a class="btn" href="https://www.google.com/maps?q=12.822316,79.732914" target="_blank">
+    📍 Open Location in Google Maps
+  </a>
+</section>
+
+<section class="center">
+  <h2>Scan for Location</h2>
+  <!-- QR IMAGE FILE NAME: location-qr.png -->
+  <img src="location-qr.png" width="150" alt="Location QR Code">
+</section>
+
+<footer>
+  © 2025 Sanju Fashion | Kanchipuram
+</footer>
+
+</body>
+</html>
